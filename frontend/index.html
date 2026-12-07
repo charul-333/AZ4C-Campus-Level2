@@ -1,43 +1,369 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TiffinRocket | Customer Intelligence</title><link rel="stylesheet" href="style.css"></head>
-<body><aside class="sidebar">
-<a class="brand" href="#overview"><span class="logo">tr</span><span><b>TiffinRocket</b><small>VOICE OF CUSTOMER</small></span></a>
-<div class="workspace"><span class="ws-icon">T</span><span><b>Operations workspace</b><small>Customer intelligence</small></span><span class="arrow">⌄</span></div>
-<label>WORKSPACE</label><nav>
-<a class="active" href="#overview"><i>▦</i>Overview</a><a href="#data"><i>▤</i>Data & coverage</a><a href="#themes"><i>⌗</i>Theme classification</a><a href="#sentiment"><i>◉</i>Sentiment analysis</a><a href="#report"><i>▥</i>Weekly report</a>
-</nav><label>MODEL & QUALITY</label><nav>
-<a href="#method"><i>⌘</i>ML methodology</a><a href="#evaluation"><i>◫</i>Model evaluation</a><a href="#testing"><i>✓</i>Tests & validation</a><a href="#research"><i>▧</i>Research notes</a>
-</nav><div class="side-bottom"><div class="status"><i></i><span><b>Local project workspace</b><small>AZ4C · Level 2</small></span></div><div class="user"><span class="avatar">AZ</span><span><b>AZ4C Candidate</b><small>Campus Challenge</small></span></div></div></aside>
-<main><header><div class="crumb">Projects <span>/</span> Customer complaints <span>/</span> <b>Overview</b></div><div class="local">● LOCAL PROJECT</div></header>
-<section class="hero" id="overview"><div class="hero-copy"><div class="eyebrow">AZ4C CAMPUS CHALLENGE <span>·</span> LEVEL 02</div><h1>Customer complaints<br><em>intelligence</em></h1><p>Turn unstructured food-delivery reviews into clear operational priorities. Explore the dataset, classify customer feedback and surface the problems that need attention.</p><div class="actions"><a class="primary" href="#report">Explore weekly report ↗</a><a class="secondary" href="#method">View methodology</a></div></div><div class="visual"><div class="ring r1"></div><div class="ring r2"></div><div class="core">VOC<small>INSIGHTS</small></div><div class="float f1"><b>7 themes</b><small>Classification taxonomy</small></div><div class="float f2"><b>3 sentiments</b><small>Customer mood signals</small></div><div class="orbit-caption">LISTEN　→　UNDERSTAND　→　ACT</div></div></section>
-<section class="section" id="data"><div class="heading"><div><small>01 / PROJECT SNAPSHOT</small><h2>At a glance</h2><p>Core work areas in the Level 2 customer complaints solution.</p></div><span class="tag">PROJECT SCOPE</span></div>
-<div class="metrics"><article><span class="metric-icon blue">▤</span><small>INPUT</small><h3>Review data</h3><p>Candidate-specific CSV generated from the invitation email.</p><footer>DATA INGESTION <b>01</b></footer></article><article><span class="metric-icon teal">⌗</span><small>CLASSIFICATION</small><h3>7 themes</h3><p>Late delivery, cold food, wrong item, rude staff, price, app issue and other.</p><footer>THEME LABELS <b>02</b></footer></article><article><span class="metric-icon coral">◉</span><small>SENTIMENT</small><h3>3 outcomes</h3><p>Positive, negative and neutral customer sentiment.</p><footer>SENTIMENT LABELS <b>03</b></footer></article><article><span class="metric-icon gold">▥</span><small>BUSINESS OUTPUT</small><h3>Top 3 problems</h3><p>Weekly negative complaint ranking with one example each.</p><footer>WEEKLY REPORT <b>04</b></footer></article></div></section>
-<section class="section" id="themes"><div class="heading"><div><small>02 / REVIEW UNDERSTANDING</small><h2>Theme classification</h2><p>Each review receives one primary issue category.</p></div><span class="tag">7 REQUIRED THEMES</span></div><div class="themes">
-<div class="theme"><span class="ticon c1">↗</span><span><b>Late delivery</b><small>Delayed orders, rider arrival and ETA issues</small></span><code>LATE</code></div>
-<div class="theme"><span class="ticon c2">♨</span><span><b>Cold food</b><small>Food temperature and freshness on arrival</small></span><code>COLD</code></div>
-<div class="theme"><span class="ticon c3">▣</span><span><b>Wrong item</b><small>Missing, incorrect or swapped order items</small></span><code>ITEM</code></div>
-<div class="theme"><span class="ticon c4">♧</span><span><b>Rude staff</b><small>Unhelpful or disrespectful interactions</small></span><code>STAFF</code></div>
-<div class="theme"><span class="ticon c5">₹</span><span><b>Price</b><small>Cost, fees, value and pricing complaints</small></span><code>PRICE</code></div>
-<div class="theme"><span class="ticon c6">⌘</span><span><b>App issue</b><small>Payment, checkout, tracking and app errors</small></span><code>APP</code></div>
-<div class="theme wide"><span class="ticon c7">···</span><span><b>Other</b><small>Feedback outside the six defined themes</small></span><code>OTHER</code></div></div></section>
-<section class="section" id="sentiment"><div class="heading"><div><small>03 / CUSTOMER MOOD</small><h2>Sentiment analysis</h2><p>Sentiment is predicted separately from the review theme.</p></div><span class="tag">3 SENTIMENT CLASSES</span></div><div class="sentiments">
-<article><span class="sicon good">+</span><div><b>Positive</b><p>Satisfaction, appreciation or a favourable experience.</p></div><small>POSITIVE</small></article>
-<article><span class="sicon mid">=</span><div><b>Neutral</b><p>Factual or mixed feedback without a strong opinion.</p></div><small>NEUTRAL</small></article>
-<article><span class="sicon bad">−</span><div><b>Negative</b><p>Dissatisfaction, frustration or an unsatisfactory experience.</p></div><small>NEGATIVE</small></article></div>
-<div class="callout"><b>i</b><p><strong>Two different predictions:</strong> “The food was tasty, but it arrived very late” can be tagged as <b>late delivery</b> with <b>negative</b> sentiment.</p></div></section>
-<section class="section" id="report"><div class="heading"><div><small>04 / OPERATIONS OUTPUT</small><h2>Weekly problem report</h2><p>Negative reviews within the requested seven-day period.</p></div><span class="tag goldtag">CORE LEVEL 2 DELIVERABLE</span></div>
-<div class="report"><div class="report-head"><div><small>TIFFINROCKET · OPERATIONS SUMMARY</small><h3>Top customer problems</h3><p>Generated by the weekly reporting function</p></div><div class="week"><small>REPORT WINDOW</small><b>7-day period</b><span>Selected week start date</span></div></div><div class="report-labels"><span>RANKED PROBLEM</span><span>NEGATIVE REVIEWS</span><span>REPRESENTATIVE EXAMPLE</span></div><div class="empty"><span>▥</span><div><b>Weekly report data will appear here</b><p>Connect the Python output to show up to three themes, their negative-review counts and one example review for each.</p></div></div><div class="rules">REPORT RULES　·　Negative sentiment only　·　Excludes “other”　·　Highest count first</div></div></section>
-<section class="section" id="method"><div class="heading"><div><small>05 / HOW THE SYSTEM WORKS</small><h2>ML methodology</h2><p>A lightweight, explainable text-classification pipeline for labelled customer reviews.</p></div><span class="tag">PYTHON · SCIKIT-LEARN</span></div><div class="pipeline">
-<article><small>STEP 01</small><span>▤</span><b>Input reviews</b><p>Read review text and available labels from the generated CSV.</p><em>DATA SOURCE</em></article><i>→</i><article><small>STEP 02</small><span>Aa</span><b>Text features</b><p>Normalize text and convert words and character patterns into TF-IDF features.</p><em>PREPROCESSING</em></article><i>→</i><article><small>STEP 03</small><span>⌘</span><b>ML models</b><p>Train separate Logistic Regression classifiers for theme and sentiment.</p><em>CLASSIFICATION</em></article><i>→</i><article><small>STEP 04</small><span>▥</span><b>Business insights</b><p>Aggregate negative reviews and create the weekly top-three report.</p><em>REPORTING</em></article></div><div class="method-note"><b>Why this approach?</b><span>TF-IDF with word and character n-grams captures useful phrases and spelling variations. Logistic Regression is fast, reproducible and runs locally without a paid model API.</span></div></section>
-<section class="section" id="evaluation"><div class="heading"><div><small>06 / MODEL QUALITY</small><h2>Model evaluation</h2><p>Enter measured results after running the evaluator on your personal dataset.</p></div><span class="tag">MEASURE, THEN REPORT</span></div><div class="eval">
-<article><small>THEME CLASSIFICATION</small><h3>Pending run</h3><p>Accuracy, precision, recall and F1-score for seven theme labels.</p><footer>OUTPUT <b>scripts/evaluate.py</b></footer></article>
-<article><small>SENTIMENT CLASSIFICATION</small><h3>Pending run</h3><p>Accuracy, precision, recall and F1-score for three sentiment labels.</p><footer>OUTPUT <b>scripts/evaluate.py</b></footer></article>
-<article><small>APPROACH COMPARISON</small><h3>Rules vs ML</h3><p>Compare a keyword baseline with TF-IDF and Logistic Regression.</p><footer>DOCUMENT <b>RESEARCH.md</b></footer></article></div><div class="callout warning"><b>!</b><p><strong>Do not invent performance figures.</strong> This section is marked pending until you run evaluation and enter actual measurements.</p></div></section>
-<section class="section" id="testing"><div class="heading"><div><small>07 / RELIABILITY</small><h2>Tests & validation</h2><p>Preserve the starter package interface because hidden tests import its original functions.</p></div><span class="tag">PYTEST</span></div><div class="testing"><div class="terminal"><div class="lights">● ● ●</div><small>VS CODE TERMINAL</small><code>python -m pytest -q</code><p>Run from the project root with the virtual environment activated.</p></div><div class="testlist"><div><i>✓</i><span><b>Theme and sentiment outputs</b><small>Check expected labels and result structure.</small></span></div><div><i>✓</i><span><b>Input order and empty input</b><small>Preserve one prediction per input review.</small></span></div><div><i>✓</i><span><b>Weekly report logic</b><small>Check date range, negative-only counts and ordering.</small></span></div><div><i>✓</i><span><b>Custom edge cases</b><small>Test ambiguous, short and informal reviews.</small></span></div></div></div></section>
-<section class="section" id="research"><div class="heading"><div><small>08 / DECISION RECORD</small><h2>Research notes</h2><p>Document alternatives, selection rationale and measured evidence in RESEARCH.md.</p></div><span class="tag">RESEARCH.MD</span></div><div class="research">
-<article><strong>A</strong><b>Keyword rules</b><p>Simple, fast and easy to explain, but brittle when wording, spelling or context changes.</p><small>BASELINE APPROACH</small></article>
-<article class="chosen"><strong>B</strong><b>TF-IDF + Logistic Regression</b><p>Learns from labelled reviews, supports multiclass tasks and runs locally with modest resources.</p><small>SELECTED APPROACH</small></article>
-<article><strong>C</strong><b>Large language model</b><p>Can interpret complex context, but introduces latency, cost and external model dependencies.</p><small>ALTERNATIVE CONSIDERED</small></article></div></section>
-<footer class="footer"><b>tr　TiffinRocket</b><span>Customer Complaints Intelligence · AZ4C Campus Challenge · Level 2</span><a href="#overview">Back to top ↑</a></footer>
-</main></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TiffinRocket | Review Analyzer</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="logo">TR</div>
+        <div>
+            <h2>TiffinRocket</h2>
+            <p>Customer Intelligence</p>
+        </div>
+    </div>
+
+    <span class="tagline">Fresh insights from every order</span>
+</header>
+
+
+<main class="container">
+
+    <!-- REVIEW ANALYZER -->
+    <section class="analyzer card">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">CUSTOMER FEEDBACK</p>
+                <h1>Review Analyzer</h1>
+                <p class="subtitle">
+                    Analyze customer feedback using our machine learning system.
+                </p>
+            </div>
+
+            <span class="status">● Analysis Engine</span>
+        </div>
+
+        <textarea
+            id="reviewInput"
+            placeholder="Enter a customer review here..."
+        ></textarea>
+
+        <div class="samples">
+            <button class="sample-btn"
+                onclick="setReview('The delivery was very late')">
+                Late Delivery
+            </button>
+
+            <button class="sample-btn"
+                onclick="setReview('My food arrived completely cold')">
+                Cold Food
+            </button>
+
+            <button class="sample-btn"
+                onclick="setReview('I received the wrong food item')">
+                Wrong Item
+            </button>
+
+            <button class="sample-btn"
+                onclick="setReview('The delivery person was very rude')">
+                Rude Staff
+            </button>
+
+            <button class="sample-btn"
+                onclick="setReview('The food was delicious and delivery was excellent')">
+                Positive
+            </button>
+        </div>
+
+        <button class="analyze-btn" id="analyzeBtn"
+            onclick="analyzeReview()">
+            Analyze Review →
+        </button>
+
+        <div id="result" class="result hidden">
+            <h3>Analysis Result</h3>
+
+            <div class="result-grid">
+                <div class="result-item">
+                    <span>Predicted Theme</span>
+                    <strong id="themeResult">—</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Predicted Sentiment</span>
+                    <strong id="sentimentResult">—</strong>
+                </div>
+            </div>
+        </div>
+
+        <p id="errorMessage" class="error hidden"></p>
+
+    </section>
+
+
+    <!-- WEEKLY REPORT -->
+    <section class="weekly-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">CUSTOMER EXPERIENCE</p>
+                <h2>Weekly Top Issues</h2>
+                <p class="subtitle">
+                    The three most reported negative complaint themes.
+                </p>
+            </div>
+
+            <select id="weekSelect" onchange="loadWeeklyReport()">
+                <option value="">Select a week</option>
+            </select>
+        </div>
+
+        <div id="weeklyResults" class="weekly-results">
+
+            <div class="empty-state">
+                <h3>Weekly report</h3>
+                <p>
+                    Select a week to view the top three customer complaints.
+                </p>
+            </div>
+
+        </div>
+
+        <p id="weeklyError" class="error hidden"></p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            TIFFINROCKET · CUSTOMER COMPLAINTS INTELLIGENCE
+        </p>
+        <span>AZ4C CAMPUS CHALLENGE · LEVEL 2</span>
+    </footer>
+
+</main>
+
+
+<script>
+
+// Set a sample review in the text box
+function setReview(text) {
+    document.getElementById("reviewInput").value = text;
+}
+
+
+// Convert Python labels into readable text
+function readableLabel(value) {
+    if (!value) return "Unknown";
+
+    return String(value)
+        .replaceAll("_", " ")
+        .replace(/\b\w/g, char => char.toUpperCase());
+}
+
+
+// Analyze a customer review
+async function analyzeReview() {
+
+    const review = document.getElementById("reviewInput").value.trim();
+    const button = document.getElementById("analyzeBtn");
+    const result = document.getElementById("result");
+    const error = document.getElementById("errorMessage");
+
+    result.classList.add("hidden");
+    error.classList.add("hidden");
+
+    if (!review) {
+        error.textContent = "Please enter a customer review first.";
+        error.classList.remove("hidden");
+        return;
+    }
+
+    button.disabled = true;
+    button.textContent = "Analyzing...";
+
+    try {
+
+        const response = await fetch("/api/classify", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                review: review
+            })
+        });
+
+        if (!response.ok) {
+            throw new Error("Classification request failed.");
+        }
+
+        const data = await response.json();
+
+        document.getElementById("themeResult").textContent =
+            readableLabel(data.theme);
+
+        document.getElementById("sentimentResult").textContent =
+            readableLabel(data.sentiment);
+
+        result.classList.remove("hidden");
+
+    } catch (err) {
+
+        error.textContent =
+            "Unable to analyze review. Check that the backend is running and the API is connected.";
+
+        error.classList.remove("hidden");
+
+    } finally {
+
+        button.disabled = false;
+        button.textContent = "Analyze Review →";
+
+    }
+}
+
+
+// Load available weeks from Python
+async function loadWeeks() {
+
+    const select = document.getElementById("weekSelect");
+
+    try {
+
+        const response = await fetch("/api/weeks");
+
+        if (!response.ok) {
+            throw new Error("Could not load weeks");
+        }
+
+        const data = await response.json();
+
+        select.innerHTML = '<option value="">Select a week</option>';
+
+        const weeks = data.weeks || [];
+
+        weeks.forEach(week => {
+
+            const option = document.createElement("option");
+
+            option.value = week;
+            option.textContent = week;
+
+            select.appendChild(option);
+
+        });
+
+    } catch (err) {
+
+        document.getElementById("weeklyError").textContent =
+            "Unable to load available weeks.";
+
+        document.getElementById("weeklyError").classList.remove("hidden");
+
+    }
+}
+
+
+// Load the selected weekly report
+async function loadWeeklyReport() {
+
+    const week = document.getElementById("weekSelect").value;
+    const container = document.getElementById("weeklyResults");
+    const error = document.getElementById("weeklyError");
+
+    error.classList.add("hidden");
+
+    if (!week) {
+        container.innerHTML = `
+            <div class="empty-state">
+                <h3>Weekly report</h3>
+                <p>Select a week to view the top three complaints.</p>
+            </div>
+        `;
+        return;
+    }
+
+    container.innerHTML = "<p>Loading weekly report...</p>";
+
+    try {
+
+        const response = await fetch(
+            "/api/weekly-report?week_start=" + encodeURIComponent(week)
+        );
+
+        if (!response.ok) {
+            throw new Error("Could not load report");
+        }
+
+        const data = await response.json();
+
+        const issues = data.top_3 || data.issues || [];
+
+        if (issues.length === 0) {
+            container.innerHTML = `
+                <div class="empty-state">
+                    <h3>No complaints found</h3>
+                    <p>No report entries were returned for this week.</p>
+                </div>
+            `;
+            return;
+        }
+
+        container.innerHTML = issues.map((item, index) => {
+
+            const theme = readableLabel(item.theme);
+            const count = item.count ?? 0;
+            const example = item.example ?? "No example available.";
+
+            return `
+                <article class="issue-card">
+                    <div class="issue-number">#${index + 1}</div>
+
+                    <div class="issue-content">
+                        <h3>${escapeHTML(theme)}</h3>
+                        <p>${escapeHTML(example)}</p>
+                    </div>
+
+                    <div class="issue-count">
+                        ${escapeHTML(count)}
+                        <small>Complaints</small>
+                    </div>
+                </article>
+            `;
+
+        }).join("");
+
+    } catch (err) {
+
+        container.innerHTML = "";
+
+        error.textContent =
+            "Unable to load the weekly report. Check the backend connection.";
+
+        error.classList.remove("hidden");
+
+    }
+
+}
+
+
+// Protect text inserted into HTML
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
+
+
+// Load week list when the page opens
+document.addEventListener("DOMContentLoaded", loadWeeks);
+
+</script>
+
+</body>
+</html>
